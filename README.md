@@ -112,33 +112,41 @@ Esto permite identificar artículos más relevantes dentro de la red.
 
 # Ejecución del proyecto
 
-## Requisitos
+## Requisitos previos
 
-- Python 3.14.5 instalado
+*   **Python 3.14.5 o superior** instalado.
+*   **Git** instalado y configurado.
+*   **Conexión a internet** (solo para clonar el repositorio).
 
-Verificar instalación:
-
+Verificar instalaciones:
 ```bash
-python --version
+python3 --version
+git --version
 ```
 
 ---
 
 ## Ejecutar
 
-Desde la carpeta principal:
+- 1. Clonar el repositorio
 
 ```bash
-python src/main.py
+git clone https://github.com/carlosbuguenocortes/Taller-1-Proga-Cientifica-.git
 ```
 
-o en algunos sistemas:
+- 2. Entrar a la carpeta del proyecto
 
+```bash
+cd Taller-1-Proga-Cientifica-
+```
+
+3. Ejecutar el programa
 ```bash
 python3 src/main.py
 ```
 
 ---
+
 
 # Resultados obtenidos
 
